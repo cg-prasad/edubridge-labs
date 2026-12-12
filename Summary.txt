@@ -1,0 +1,11 @@
+Summary: Implementing AWS Secrets Manager
+
+Store Credentials: Save your RDS username, password, endpoint, and port inside a new secret in AWS Secrets Manager (rds-lab/db-credentials).
+
+Create Least-Privilege Policy: Create an IAM policy granting only the secretsmanager:GetSecretValue permission scoped specifically to that secret's ARN.
+
+Attach IAM Role to EC2: Create an EC2 IAM role with that policy attached and assign it to your running EC2 instance so the server receives temporary AWS credentials automatically.
+
+Update Python Code: Replace hardcoded credentials in app.py with a boto3 call that fetches and parses the secret JSON from AWS at runtime.
+
+Deploy & Run: Install boto3 on the EC2 instance and restart the Python application.
