@@ -7,8 +7,8 @@ from flask import Flask, render_template_string
 application = Flask(__name__)
 app = application  # Keeps compatibility if you still run it locally
 
-SECRET_NAME = "python-db-secret1"
-REGION_NAME = "ap-south-1"  # e.g., "us-east-1" or "ap-south-1"
+SECRET_NAME = "YOUR-SECRET-NAME"
+REGION_NAME = "YOUR-REGION"  # e.g., "us-east-1" or "ap-south-1"
 DB_NAME = "lab_db"
 
 def get_db_credentials():
